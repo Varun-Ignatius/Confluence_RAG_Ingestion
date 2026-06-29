@@ -1,0 +1,23 @@
+# Configuration
+python-dotenv
+
+# Confluence API Client
+atlassian-python-api
+
+# RAG Framework
+langchain
+langchain-community
+langchain-text-splitters
+
+# Vector Database (Local)
+chromadb
+
+# Embeddings & LLM (OpenAI as standard, change if you use another provider)
+langchain-openai
+openai
+
+# Document Parsing Utilities
+beautifulsoup4
+html2text
+lxml
+
