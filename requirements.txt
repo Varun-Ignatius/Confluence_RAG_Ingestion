@@ -9,12 +9,12 @@ langchain
 langchain-community
 langchain-text-splitters
 
-# Vector Database (Local)
+# Vector Database 
 chromadb
+langchain_chroma 
 
-# Embeddings & LLM (OpenAI as standard, change if you use another provider)
-langchain-openai
-openai
+# Embeddings & LLM 
+langchain_ollama
 
 # Document Parsing Utilities
 beautifulsoup4
